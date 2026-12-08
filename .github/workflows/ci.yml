@@ -2,7 +2,8 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   pull_request:
 
 permissions:
@@ -16,7 +17,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-      - uses: actions/checkout@v7
+        uses: actions/checkout@v7
 
       - name: Build Docker image and run tests
         run: docker build --pull -t ferienwohnung:ci .
