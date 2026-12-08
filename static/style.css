@@ -1,0 +1,234 @@
+:root{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#292a29;background:#242424;font-synthesis:none}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at center,#383838,#1c1c1c);min-height:100vh}main{width:min(1280px,calc(100% - 64px));min-height:740px;margin:5vh auto;background:#faf9f6;border-radius:21px;padding:30px clamp(20px,8%,135px) 40px;box-shadow:0 28px 70px #0003}.top{display:flex;justify-content:space-between;align-items:center;min-height:34px}.brand{font-size:11px;letter-spacing:.15em;color:#858580}#who{position:relative;z-index:20}.account-toggle{display:flex;align-items:center;gap:10px;border:1px solid #e9e7df;border-radius:24px;background:transparent;padding:8px 15px;font-size:12px;color:#595a56;cursor:pointer;max-width:min(260px,65vw)}.account-toggle #accountName{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.account-toggle:hover,.account-toggle[aria-expanded="true"]{background:#f1f0eb}.account-toggle:focus-visible,.account-logout:focus-visible{outline:2px solid #596e58;outline-offset:3px}.account-caret{font-size:14px;line-height:1}.account-menu{position:absolute;top:calc(100% + 8px);right:0;min-width:160px;padding:6px;border:1px solid #e9e7df;border-radius:12px;background:#fffefa;box-shadow:0 10px 25px #0002}.account-logout{display:block;width:100%;text-align:left;background:transparent;border:0;color:#292a29;font-size:13px;padding:10px 12px;border-radius:7px;cursor:pointer}.account-logout:hover{background:#f1f0eb}.calendar-heading{display:flex;justify-content:space-between;align-items:end;margin-top:12px;margin-bottom:8px}.calendar-heading h1{font-size:clamp(32px,4.5vw,56px);line-height:1.05;letter-spacing:-.065em;font-weight:680;margin:0;text-transform:capitalize}.year-nav{display:flex;align-items:center;gap:14px;padding-bottom:14px}.year-nav strong{font-size:20px}.circle{border:1px solid #e8e5db;border-radius:50%;background:transparent;color:#5d5d58;width:30px;height:30px;padding:0;cursor:pointer}#months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));border-bottom:1px solid #7e7e78;padding:5px 0 9px;gap:3px}#months button{border:0;background:transparent;color:#888880;font-size:11px;padding:7px 0;cursor:pointer}#months button.active{background:#292a29;color:#fff;border-radius:20px;justify-self:center;padding:7px 12px}.calendar{margin-top:0}.weekdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-bottom:1px solid #e8e7e0}.weekday{font-size:11px;color:#81817b;padding:14px 7px}.week{position:relative;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));height:83px;border-bottom:1px solid #e8e7e0}.day{position:relative;padding:10px 7px;min-width:0;cursor:crosshair;touch-action:none;user-select:none}.day .number{font-size:16px;font-weight:500}.day.outside .number{color:#b8b8b0}.day.selected,.day.drag-preview{background:#e2e9df}.day.drag-invalid{background:#f2dddd!important}.day.blocked{cursor:pointer}.day:focus-visible{outline:2px solid #506b52;outline-offset:-3px}.bar{position:absolute;top:40px;height:26px;border-radius:6px;background:#d8ddd3;z-index:3;display:flex;align-items:center;overflow:hidden;border:0;padding:0 9px;text-align:left;cursor:pointer;color:#4d5c4c;font-size:11px;font-weight:500;white-space:nowrap;text-overflow:ellipsis}.bar:nth-of-type(3n){background:#d9dce0;color:#555d67}.bar:nth-of-type(3n + 1){background:#e0e1d8}.bar:focus-visible{outline:2px solid #222}.calendar-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:18px;color:#99988f;font-size:11px}.text-btn{background:none;color:#66665e;border:0;padding:8px 0;cursor:pointer;font-size:12px}button{font:inherit}.panel{border:1px solid #e9e7df;border-radius:12px;padding:20px;margin:25px 0;background:#fffefa;max-width:600px}.panel h2{margin:0 0 8px;font-size:19px}.panel p{font-size:13px;color:#77776f}label{display:block;font-size:13px;color:#555;margin:14px 0}input:not([type=checkbox]){display:block;width:100%;margin-top:6px;border:1px solid #deded5;border-radius:7px;padding:11px;font:inherit;background:white}.checkline{display:flex;align-items:center;gap:12px}.checkline input{width:19px;height:19px;accent-color:#566d56;cursor:pointer}button:not(.circle):not(.text-btn):not(.bar):not(.month):not(.account-toggle):not(.account-logout){background:#303330;color:#fff;border:0;border-radius:7px;padding:11px 16px;cursor:pointer}button.secondary{background:#e9ece6!important;color:#39463b!important}button.danger{background:#a03f39!important}button:disabled{opacity:.45;cursor:not-allowed!important}.extras{max-width:600px}.extras summary{cursor:pointer;font-size:13px;font-weight:600}.booking{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #eee;font-size:13px}#error{color:#a12d28;min-height:20px}#error.positive{color:#3c7151}#auth{margin:55px auto}#qr{max-width:210px}pre{white-space:pre-wrap;overflow-wrap:anywhere}dialog{border:1px solid #e5e4de;border-radius:16px;width:min(430px,calc(100% - 32px));padding:26px;background:#faf9f6;color:#30302d;box-shadow:0 22px 80px #0004}dialog::backdrop{background:#14141488}.dialog-head{display:flex;align-items:center;justify-content:space-between;color:#898980;font-size:10px;letter-spacing:.13em}dialog h2{font-size:30px;letter-spacing:-.04em;margin:15px 0 25px}dl{display:grid;grid-template-columns:1fr 1.4fr;gap:12px;font-size:13px}dt{color:#8a8a81}dd{margin:0;font-weight:600}.dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}small{display:block;color:#85857b;font-size:12px;margin-top:10px}[hidden]{display:none!important}@media(max-width:650px){main{width:100%;min-height:100vh;margin:0;border-radius:0;padding:18px 12px 35px}.calendar-heading h1{font-size:32px}.year-nav{gap:7px}.year-nav strong{font-size:16px}#months{gap:0}#months button{font-size:9px}.week{height:77px}.day{padding:9px 4px}.day .number{font-size:13px}.weekday{font-size:10px;padding:12px 4px}.bar{top:38px;height:24px;font-size:10px;padding:0 5px}.calendar-actions span{display:none}.panel{padding:15px}.brand{font-size:9px}}
+
+/* v3.3: responsive drag selection and clear focus treatment */
+.day.drag-preview{box-shadow:inset 0 -3px #7a9d82}.day.drag-invalid{box-shadow:inset 0 -3px #bb6868}.bar:hover{filter:brightness(.96)}.bar:focus-visible,.day:focus-visible{outline:2px solid #496a52;outline-offset:-2px}
+
+/* v3.5: live range selection with a visible exclusive checkout marker. */
+.day.drag-preview{background:#dcebdd!important;box-shadow:inset 0 -4px #729d80;transition:background .08s ease}
+.day.drag-invalid{background:#f5dede!important;box-shadow:inset 0 -4px #b95c5c}
+.day.checkout-preview,.day.departure-selected{background:#e8f0e7!important;outline:2px dashed #527a5e;outline-offset:-2px}
+.day.checkout-preview::after,.day.departure-selected::after{
+ content:'Abreise';position:absolute;top:31px;left:7px;z-index:4;
+ font-size:10px;font-weight:600;line-height:1;color:#406548;pointer-events:none;
+}
+@media(max-width:650px){.day.checkout-preview::after,.day.departure-selected::after{top:30px;left:4px;font-size:9px}}
+
+
+/* v3.7: iOS Safari/PWA booking dialog never grows beyond the visual viewport.
+   Do not disable pinch-to-zoom: accessibility zoom must remain available. */
+#bookingDialog {
+  box-sizing: border-box;
+  width: min(430px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+#bookingDialog h2,
+#bookingDialog dd { overflow-wrap: anywhere; }
+#bookingDialog dl {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+}
+#bookingDialog dt,
+#bookingDialog dd { min-width: 0; }
+#bookingDialog .dialog-actions > button { min-width: 0; }
+
+@media (max-width: 650px) {
+  /* iOS automatically magnifies the whole page when focusing form inputs
+     whose font size is below 16px. Keep text legible, avoid that zoom. */
+  html { -webkit-text-size-adjust: 100%; }
+  input:not([type=checkbox]), textarea, select { font-size: 16px; }
+  #bookingDialog {
+    width: calc(100vw - 24px);
+    max-width: calc(100vw - 24px);
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    margin: auto;
+    padding: 20px 18px;
+    border-radius: 16px;
+  }
+  #bookingDialog .dialog-head { gap: 12px; }
+  #bookingDialog #closeDialog {
+    flex: 0 0 34px;
+    width: 34px;
+    height: 34px;
+  }
+  #bookingDialog h2 { font-size: 25px; line-height: 1.15; margin: 14px 0 20px; }
+  #bookingDialog dl {
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.25fr);
+    gap: 11px 8px;
+    font-size: 13px;
+  }
+  #bookingDialog .dialog-actions {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 9px;
+  }
+  #bookingDialog .dialog-actions > button {
+    width: 100%;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding: 12px 10px;
+    font-size: 14px;
+  }
+}
+
+/* V3.8: compact, accessible annual-report summary. */
+.annual-report{max-width:680px}
+.report-intro,.report-empty,.report-note,.report-created{color:#77776f;font-size:12px;line-height:1.6}
+.report-year-label{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.report-year-label select{font:inherit;padding:9px 12px;border:1px solid #deded5;border-radius:8px;background:white;color:#303330}
+.report-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:15px 0 20px}
+.report-stat{background:#f1f2ed;padding:16px;border-radius:11px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.report-stat>span{color:#77776f;font-size:12px}
+.report-stat>strong{font-size:27px;line-height:1.3;color:#292a29;font-variant-numeric:tabular-nums}
+.report-stat>small{margin:0;font-size:11px;line-height:1.5}
+.annual-report h3{font-size:15px;margin:20px 0 3px}
+.annual-report .report-summary{margin:3px 0 14px}
+.report-users{display:grid;gap:10px}
+.report-user{display:grid;grid-template-columns:minmax(80px,1fr) minmax(30px,1.2fr) 24px;align-items:center;gap:12px;font-size:12px}
+.report-user-name{overflow-wrap:anywhere}
+.report-track{display:block;height:8px;border-radius:99px;background:#eee;overflow:hidden}
+.report-track-fill{display:block;background:#859a84;height:100%;border-radius:99px}
+.report-user strong{text-align:right;font-size:12px;font-variant-numeric:tabular-nums}
+.report-note{margin-top:17px}
+@media(max-width:650px){
+ .report-stats{gap:8px}
+ .report-stat{padding:12px}
+ .report-stat>strong{font-size:24px}
+ .report-user{grid-template-columns:minmax(90px,1.25fr) minmax(25px,1fr) 20px;gap:7px}
+ .report-year-label select{font-size:16px}
+}
+
+/* v3.9: public availability mode, no sensitive panels or interactions. */
+.public-view .reservation,.public-view .extras{display:none!important}
+.public-calendar .day{cursor:default}
+.public-calendar .bar{cursor:default}
+.public-calendar .day:hover{background:transparent}
+#guestLogin{margin-left:auto}
+#detailCleaningRead strong{font-weight:700}
+
+/* v3.13: responsive user management actions (admin only). */
+.user-entry{border-bottom:1px solid #e9e7df;padding:14px 0;min-width:0}
+.user-entry-header{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.user-entry-name{min-width:100px;flex:1;overflow-wrap:anywhere;font-size:13px}
+.user-entry-name strong{display:block}.user-entry-name small{margin-top:4px}
+.user-entry-actions{display:flex;align-items:flex-start;gap:8px;flex-wrap:wrap;max-width:100%}
+.user-entry-actions>button,.user-password-reset>summary{font-size:12px!important;padding:9px 11px!important;min-height:35px}
+.user-password-reset{position:relative;min-width:0}
+.user-password-reset>summary{cursor:pointer;border-radius:7px;background:#e9ece6;color:#39463b;list-style:none}
+.user-password-reset>summary::-webkit-details-marker{display:none}
+.user-password-form{border:1px solid #deded5;background:#fffefa;border-radius:10px;padding:12px;margin-top:8px;min-width:min(260px,calc(100vw - 75px));max-width:100%}
+.user-password-form label{margin:0 0 10px}
+.user-password-form button{font-size:12px}
+@media(max-width:650px){.user-entry-header{display:block}.user-entry-actions{margin-top:10px}.user-password-form{width:100%}}
+
+/* v3.13.2: the checkout DAY is a lighter, text-free extension of the bar.
+   It is not an occupied night and never captures a click or touch. */
+.checkout-cap{position:absolute;top:40px;height:26px;border-radius:0 6px 6px 0;z-index:2;pointer-events:none}
+.checkout-cap.week-start{border-radius:6px}
+.bar.with-checkout{border-top-right-radius:0;border-bottom-right-radius:0}
+@media(max-width:650px){.checkout-cap{top:38px;height:24px}}
+
+
+/* v3.14.2: A fixed-width, centered navigation grid keeps both arrows
+   at the same screen positions for every month name. */
+.calendar-heading {
+  display: grid;
+  width: min(100%, 560px);
+  grid-template-columns: 54px minmax(0, 1fr) 54px;
+  justify-content: stretch;
+  align-items: center;
+  column-gap: 18px;
+  margin: 28px auto 16px;
+}
+.calendar-heading h1 {
+  font-size: clamp(32px, 4.5vw, 56px);
+  text-align: center;
+  line-height: 1.12;
+  white-space: nowrap;
+  letter-spacing: -.055em;
+}
+.circle.month-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  font-size: 30px;
+  line-height: 1;
+  padding-bottom: 3px;
+  color: #292a29;
+  background: #faf9f6;
+  border: 1px solid #e7e5df;
+  border-radius: 50%;
+}
+.circle.month-arrow:hover,.year-nav .circle:hover {
+  background: #f0efe9;
+  border-color: #c9cdc3;
+}
+.circle.month-arrow:focus-visible,.year-nav .circle:focus-visible {
+  outline: 2px solid #496a52;
+  outline-offset: 3px;
+}
+.calendar-footer {
+  display: flex;
+  justify-content: center;
+  margin: 28px 0 24px;
+}
+.calendar-footer .year-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0;
+}
+.calendar-footer .year-nav strong {
+  font-size: 24px;
+  font-variant-numeric: tabular-nums;
+}
+.calendar-footer .year-nav .circle {
+  width: 38px;
+  height: 38px;
+  font-size: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+.sr-only {
+  position: absolute!important;
+  width: 1px!important;
+  height: 1px!important;
+  padding: 0!important;
+  margin: -1px!important;
+  overflow: hidden!important;
+  clip-path: inset(50%)!important;
+  white-space: nowrap!important;
+  border: 0!important;
+}
+@media (max-width: 650px) {
+  .calendar-heading {
+    width: 100%;
+    grid-template-columns: 42px minmax(0, 1fr) 42px;
+    column-gap: 10px;
+    margin: 26px 0 16px;
+  }
+  .calendar-heading h1 { font-size: clamp(25px, 8vw, 32px); }
+  .circle.month-arrow {
+    width: 42px;
+    height: 42px;
+    font-size: 27px;
+    min-height: 42px;
+  }
+  .calendar-footer { margin: 26px 0 20px; }
+  .calendar-footer .year-nav strong { font-size: 20px; }
+  .calendar-footer .year-nav .circle { width: 36px; height: 36px; }
+}
+
+/* v3.14.3: show a pending arrival even when switching between months. */
+.day.arrival-selected{background:#dde8de;box-shadow:inset 0 0 0 2px #718f78}
+.day.arrival-selected .number,.day.outside.selected .number,.day.outside.drag-preview .number{color:#263f31}

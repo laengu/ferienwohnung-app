@@ -1,0 +1,37 @@
+# Example for NEW users only. Not the maintainer's production compose.yaml.
+# Placeholders are required so this file cannot silently deploy with test keys.
+services:
+  holiday-booking:
+    image: ${DOCKER_IMAGE:?Set DOCKER_IMAGE to YOUR_DOCKERHUB_USERNAME/ferienwohnung:3.15.0}
+    container_name: holiday-booking
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000" # Example: reverse proxy on the same host
+    environment:
+      APP_NAME: "${APP_NAME:-Holiday Booking}"
+      APP_URL: "${APP_URL:?Set the public HTTPS URL}"
+      TZ: "Europe/Zurich"
+      DB_HOST: "${DB_HOST:?Set the PostgreSQL hostname}"
+      DB_PORT: "${DB_PORT:-5432}"
+      DB_NAME: "${DB_NAME:?Set a private database name}"
+      DB_USER: "${DB_USER:?Set a dedicated database user}"
+      DB_PASSWORD: "${DB_PASSWORD:?Set a secret PostgreSQL password}"
+      DB_SSLMODE: "${DB_SSLMODE:-prefer}" # Prefer verify-full with verified CA in production
+      SESSION_SECRET: "${SESSION_SECRET:?Set a random secret of at least 32 characters}"
+      ADMIN_USERNAME: "${ADMIN_USERNAME:-admin}"
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Set a strong initial password}"
+      PASSWORD_MIN_LENGTH: "${PASSWORD_MIN_LENGTH:-14}"
+      DB_POOL_MAX: "3"
+      WEB_THREADS: "4"
+      # For Push, configure all three; blank values disable outgoing Push:
+      VAPID_PUBLIC_KEY: "${VAPID_PUBLIC_KEY:-}"
+      VAPID_PRIVATE_KEY: "${VAPID_PRIVATE_KEY:-}"
+      VAPID_SUBJECT: "${VAPID_SUBJECT:-}"
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:3000/health', timeout=4).close()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 210s

@@ -1,0 +1,32 @@
+// Regression: month controls above calendar, year controls underneath, no duplicate bottom links.
+const fs=require('node:fs');
+const path=require('node:path');
+const assert=require('node:assert/strict');
+const base=path.join(__dirname,'..','static');
+const html=fs.readFileSync(path.join(base,'index.html'),'utf8');
+const css=fs.readFileSync(path.join(base,'style.css'),'utf8');
+const js=fs.readFileSync(path.join(base,'app.js'),'utf8');
+const heading=html.indexOf('class="calendar-heading"');
+const month=html.indexOf('id="month"');
+const prev=html.indexOf('id="prev"');
+const next=html.indexOf('id="next"');
+const calendar=html.indexOf('id="calendar"');
+const footer=html.indexOf('class="calendar-footer"');
+const year=html.indexOf('id="year"');
+assert(heading>0 && prev>heading && prev<month && month<next && next<calendar);
+assert(footer>calendar && year>footer, 'Year navigation must be below calendar');
+assert(!html.includes('class="calendar-actions"'), 'Remove obsolete bottom navigation');
+assert(html.includes('aria-label="Vorheriger Monat"'));
+assert(html.includes('aria-label="Nächster Monat"'));
+assert(html.includes('id="calendarHint" class="sr-only"'));
+assert(css.includes('.calendar-heading h1') && css.includes('text-align: center'));
+// Fixed side columns + flexible center keep the arrows stationary for all labels.
+assert(css.includes('width: min(100%, 560px)'), 'Fixed desktop navigation width');
+assert(css.includes('grid-template-columns: 54px minmax(0, 1fr) 54px'), 'Fixed desktop arrow columns');
+assert(css.includes('grid-template-columns: 42px minmax(0, 1fr) 42px'), 'Fixed mobile arrow columns');
+assert(!css.includes('54px max-content 54px'), 'Must not depend on month label width');
+assert(js.includes("$('#prev').onclick=()=>changeMonth(-1)"));
+assert(js.includes("$('#next').onclick=()=>changeMonth(1)"));
+assert(js.includes("$('#prevYear').onclick="));
+assert(js.includes("$('#nextYear').onclick="));
+console.log('Calendar navigation structure: OK');
