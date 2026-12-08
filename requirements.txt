@@ -6,7 +6,7 @@ psycopg[binary]==3.2.9
 pyotp==2.9.0
 qrcode[pil]==8.2
 argon2-cffi==25.1.0
-cryptography==50.0.2
+cryptography==51.0.1
 pywebpush==2.5.0
 gunicorn==27.0.1
 psycopg-pool==3.2.6
