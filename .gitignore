@@ -1,0 +1,39 @@
+# Local deployments and secrets (do not commit)
+.env
+.env.*
+!.env.example
+compose.yaml
+compose.yml
+docker-compose.yaml
+docker-compose.yml
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+
+# Databases, archives, reports and logs
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+*.sql.gz
+*.log
+*.sarif
+*.zip
+*.tar
+*.tar.gz
+
+# Python, IDE and OS files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
