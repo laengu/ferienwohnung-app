@@ -29,7 +29,7 @@ class PushFormatTest(unittest.TestCase):
                 enqueue_push('Neue Buchung','Familie Beispiel','2026-11-16','2026-11-21','testuser')
                 args = db_mock.return_value.__enter__.return_value.execute.call_args.args
                 payload = json.loads(args[1][0])
-                self.assertEqual(payload['title'], 'Alpenblick: rial')
+                self.assertEqual(payload['title'], 'Alpenblick: testuser')
                 self.assertEqual(payload['body'], 'Familie Beispiel: 16.11.2026 – 21.11.2026')
 
 if __name__=='__main__':
